@@ -1,0 +1,13 @@
+{
+  "name": "queueit-root",
+  "version": "1.0.0",
+  "private": true,
+  "description": "QueueIt - Virtual Queue Management System (MERN Stack)",
+  "scripts": {
+    "server:install": "cd server && npm install",
+    "client:install": "cd client && npm install",
+    "install:all": "cd server && npm install && cd ../client && npm install",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev"
+  }
+}
